@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Twitter/X Growth Bot",
+  "name": "Twitter/X Growth Bot - Wrong_fork",
   "version": "1.0",
   "description": "Automate Twitter interactions with AI.",
   "permissions": ["scripting", "storage", "activeTab", "identity", "tabs"],
