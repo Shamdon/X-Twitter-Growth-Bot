@@ -20,8 +20,8 @@ An AI-powered Chrome extension that **automatically generates and posts tweets**
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/amehtacc/X-Twitter-Growth-Bot.git
-cd X-Twitter-Growth-Bot
+git clone https://github.com/amehtacc/X-Twitter-Growth-Bot-wrong_fork.git
+cd X-Twitter-Growth-Bot-wrong_fork
 ```
 
 2. Build the extension:
