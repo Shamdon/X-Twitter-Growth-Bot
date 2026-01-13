@@ -1,4 +1,4 @@
-# 🚀 XGrowthBot - Auto Tweet Generator using Gemini AI
+# 🚀 XGrowthBot-Wrong_fork - Auto Tweet Generator using Gemini AI
 
 An AI-powered Chrome extension that **automatically generates and posts tweets** based on topics you choose. It uses **Gemini API (Google)** for tweet generation and supports smart auto-tweet scheduling.
 
@@ -20,8 +20,8 @@ An AI-powered Chrome extension that **automatically generates and posts tweets**
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/amehtacc/X-Twitter-Growth-Bot.git
-cd X-Twitter-Growth-Bot
+git clone https://github.com/amehtacc/X-Twitter-Growth-Bot-Wrong_fork.git
+cd X-Twitter-Growth-Bot-Wrong_fork
 ```
 
 2. Build the extension:
@@ -43,7 +43,7 @@ npm run build
 ## 🧠 How It Works
 
 - You enter topics in the extension popup (e.g., "JavaScript", "Web3", "Startups").
-- XGrowthBot uses **Gemini AI** to generate a tweet using a custom dynamic prompt.
+- XGrowthBot-Wrong_fork uses **Gemini AI** to generate a tweet using a custom dynamic prompt.
 - It injects the tweet into X (Twitter) using `chrome.scripting`.
 - Optionally, it posts the tweet automatically.
 - You can toggle auto-tweeting to post tweets at a regular interval (e.g., every 3 hours).
